@@ -1,16 +1,24 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**WiseMan369/WiseMan369** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Mohammad (`WiseMan369`) 👋
 
-Here are some ideas to get you started:
+**Independent Software Developer • Founder of WiseLab Software Workshop**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Crafting 100% free, ad-free, zero-telemetry, offline/local-first tools for Windows & Android.*
+
+[![Telegram Channel](https://img.shields.io/badge/WiseLab_Channel-@TheWiseLab-ff2e3f?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/TheWiseLab)
+[![Direct Contact](https://img.shields.io/badge/Contact-@WiseMan__369-ff7a1a?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/WiseMan_369)
+
+</div>
+
+---
+
+### 🛠 Philosophy
+- **100% Offline & Local-First:** Your data stays on your device — no mandatory accounts, no cloud lock-in, no tracking.
+- **Free & Ad-Free:** Clean, fast utilities built with focus and craft.
+
+### 🚀 Featured Project
+- **[WisePlanner](https://github.com/WiseMan369/WisePlanner)** — Offline daily planner & Focus To-Do app for Windows (Web/Desktop) and Native Android (Kotlin / Jetpack Compose).
+
+### 🧰 Tech Stack
+`Kotlin` · `Jetpack Compose` · `Room` · `JavaScript` · `HTML5 / CSS3` · `PowerShell` · `Inno Setup`
