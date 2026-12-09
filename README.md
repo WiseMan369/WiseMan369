@@ -1,5 +1,7 @@
 <div align="center">
-<img src="assets/banner.jpg" alt="WiseLab — Crafting 100% Free, Offline-First Software" width="100%" />
+
+<img src="photo_2026-12-09_11-36-34.jpg" alt="WiseLab — Crafting 100% Free, Offline-First Software" width="100%" />
+
 # Hi, I'm Mohammad (`WiseMan369`) 👋
 
 **Independent Software Developer • Founder of WiseLab Software Workshop**
